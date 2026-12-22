@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Tamil Heritage Explorer</title>
+
+  <style>
+
+    body{
+      font-family: Arial, sans-serif;
+      margin:0;
+      background:#f4f4f4;
+    }
+
+    header{
+      background:#6b1d1d;
+      color:white;
+      text-align:center;
+      padding:25px;
+    }
+
+    header h1{
+      margin:0;
+      font-size:40px;
+    }
+
+    header p{
+      margin-top:10px;
+      font-size:18px;
+    }
+
+    .container{
+      width:90%;
+      margin:auto;
+      padding:30px 0;
+    }
+
+    .intro-box{
+      background:white;
+      padding:25px;
+      border-radius:15px;
+      margin-bottom:40px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .intro-box h2{
+      color:#6b1d1d;
+      margin-bottom:15px;
+      text-align:center;
+    }
+
+    .intro-box p{
+      font-size:18px;
+      line-height:1.8;
+      text-align:justify;
+    }
+
+    .temple-card{
+      background:white;
+      margin-bottom:40px;
+      padding:25px;
+      border-radius:15px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .temple-title{
+      text-align:center;
+      color:#6b1d1d;
+      font-size:34px;
+      margin-bottom:20px;
+    }
+
+    .temple-card img{
+      width:100%;
+      height:620px;   /* Slightly reduced image size */
+      object-fit:cover;
+      border-radius:15px;
+
+      margin-top:15px;
+      margin-bottom:8px;   /* Reduced bottom space */
+
+      box-shadow:0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    h2{
+      color:#6b1d1d;
+      font-size:32px;
+    }
+
+    h3{
+      color:#8b0000;
+      margin-top:25px;
+      border-bottom:2px solid #ddd;
+      padding-bottom:5px;
+    }
+
+    p{
+      font-size:18px;
+      line-height:1.7;
+    }
+
+    ul{
+      line-height:2;
+      font-size:17px;
+      padding-left:20px;
+    }
+
+    button{
+      background:#6b1d1d;
+      color:white;
+      border:none;
+      padding:12px 18px;
+      border-radius:8px;
+      cursor:pointer;
+      font-size:16px;
+      margin-top:10px;
+    }
+
+    button:hover{
+      background:#922b2b;
+    }
+
+    .hidden{
+      display:none;
+    }
+
+    @media(max-width:768px){
+
+      .temple-card img{
+        height:400px;
+      }
+
+      header h1{
+        font-size:28px;
+      }
+
+      h2{
+        font-size:24px;
+      }
+
+      .temple-title{
+        font-size:26px;
+      }
+
+      .intro-box p{
+        font-size:16px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Tamil Heritage Explorer</h1>
+  <p>Ancient Tamil Architecture & History</p>
+</header>
+
+<div class="container">
+
+  <!-- Architecture Introduction -->
+
+  <div class="intro-box">
+
+    <h2>Architecture</h2>
+
+    <p>
+      Architecture is the art and science of designing and constructing buildings and structures.
+      In historical places, architecture reflects the culture, beliefs, lifestyle, technology,
+      and artistic skills of the people of a particular period. The style of temples, palaces,
+      forts, mosques, churches, and monuments shows how ancient civilizations used materials,
+      followed religious traditions, and expressed power and creativity through design.
+    </p>
+
+  </div>
+
+  <!-- Brihadeeswarar Temple -->
+
+  <div class="temple-card">
+
+    <h2 class="temple-title">Brihadeeswarar Temple</h2>
+
+    <img src="thanjai.jpg" alt="Brihadeeswarar Temple">
+
+    <p>
+      Located in Thanjavur and built by Raja Raja Chola I.
+    </p>
+
+    <button onclick="toggleDetails('brihadeeswarar')">
+      View Full History
+    </button>
+
+    <div id="brihadeeswarar" class="hidden">
+
+      <h3>Timeline</h3>
+
+      <ul>
+        <li>Construction started around 1003 CE</li>
+        <li>Completed in 1010 CE</li>
+        <li>Built during the peak of the Chola Empire</li>
+        <li>Recognized as UNESCO World Heritage Site in 1987</li>
+      </ul>
+
+      <h3>Dynasty</h3>
+
+      <ul>
+        <li>Built by Raja Raja Chola I</li>
+        <li>Belongs to the powerful Chola Dynasty</li>
+        <li>Represents the golden age of Tamil civilization</li>
+        <li>Showcases Chola military and cultural strength</li>
+      </ul>
+
+      <h3>Architecture</h3>
+
+      <ul>
+        <li>Constructed mainly using granite stones</li>
+        <li>Main tower (Vimana) height is about 216 feet</li>
+        <li>Dedicated to Lord Shiva</li>
+        <li>Features detailed sculptures and wall paintings</li>
+        <li>Massive Nandi statue carved from a single stone</li>
+        <li>Excellent example of Dravidian architecture</li>
+      </ul>
+
+      <h3>Historical Importance</h3>
+
+      <ul>
+        <li>Contains ancient Tamil inscriptions</li>
+        <li>Shows advanced engineering techniques of Cholas</li>
+        <li>One of the greatest temples in South India</li>
+        <li>Also known as Periya Kovil</li>
+      </ul>
+
+    </div>
+
+  </div>
+
+  <!-- Gangaikonda Cholapuram Temple -->
+
+  <div class="temple-card">
+
+    <h2 class="temple-title">Gangaikonda Cholapuram Temple</h2>
+
+    <img src="gangaikonda cholapuram.jpg" alt="Gangaikonda Cholapuram Temple">
+
+    <p>
+      Built by Rajendra Chola I after his victorious northern expedition.
+    </p>
+
+    <button onclick="toggleDetails('gangaikonda')">
+      View Full History
+    </button>
+
+    <div id="gangaikonda" class="hidden">
+
+      <h3>Timeline</h3>
+
+      <ul>
+        <li>Constructed during the 11th century</li>
+        <li>Built after Rajendra Chola conquered northern India</li>
+        <li>Became the capital city after Thanjavur</li>
+        <li>Later recognized as UNESCO World Heritage Monument</li>
+      </ul>
+
+      <h3>Dynasty</h3>
+
+      <ul>
+        <li>Built by Rajendra Chola I</li>
+        <li>Part of the mighty Chola Dynasty</li>
+        <li>Celebrates the Chola victory over northern kingdoms</li>
+        <li>Name means “City of the Chola who conquered the Ganga”</li>
+      </ul>
+
+      <h3>Architecture</h3>
+
+      <ul>
+        <li>Dedicated to Lord Shiva</li>
+        <li>Famous for smooth and elegant structure</li>
+        <li>Contains detailed stone sculptures</li>
+        <li>Features a massive Shiva Lingam</li>
+        <li>The vimana is shorter but more artistic than Thanjavur temple</li>
+        <li>Excellent example of mature Chola architecture</li>
+      </ul>
+
+      <h3>Historical Importance</h3>
+
+      <ul>
+        <li>Represents the height of Chola imperial power</li>
+        <li>Shows advanced Tamil engineering and sculpture skills</li>
+        <li>Important center of administration and culture</li>
+        <li>One of the Great Living Chola Temples</li>
+      </ul>
+
+    </div>
+
+  </div>
+
+  <!-- Chola Architecture Style -->
+
+  <div class="intro-box">
+
+    <h2><u>Chola Architecture Style</u></h2>
+
+    <ul>
+      <li>Massive stone structures built with granite</li>
+      <li>Tall vimanas that symbolize power and devotion</li>
+      <li>Detailed stone carvings with artistic perfection</li>
+      <li>Strong foundations and symmetrical construction</li>
+      <li>Large temple courtyards and mandapams</li>
+      <li>Advanced engineering techniques used during construction</li>
+      <li>Temples designed according to Dravidian architecture principles</li>
+    </ul>
+
+  </div>
+
+  <!-- Sculptures and Art -->
+
+  <div class="intro-box">
+
+    <h2><u>Sculptures and Art</u></h2>
+
+    <ul>
+      <li>Sculptures of Hindu gods and goddesses</li>
+      <li>Stone carvings based on mythological stories</li>
+      <li>Dance poses inspired by Bharatanatyam</li>
+      <li>Scenes showing the daily life of ancient people</li>
+      <li>Beautiful wall paintings and decorative pillars</li>
+      <li>Art reflecting Tamil culture and traditions</li>
+      <li>Fine craftsmanship showing Chola artistic excellence</li>
+    </ul>
+
+  </div>
+
+  <!-- Conclusion -->
+
+  <div class="intro-box">
+
+    <h2>Conclusion</h2>
+
+    <p>
+      Architecture is a powerful reflection of human history, culture, and creativity.
+      The magnificent temples of the Chola dynasty, such as Gangaikonda Cholapuram and
+      Rajesvara Peruvudaiyar Temple, showcase outstanding architectural planning,
+      engineering excellence, and artistic mastery. These monuments were not only places
+      of worship but also centers of culture, education, and social life. Even after
+      centuries, they continue to inspire architects, historians, and visitors from around
+      the world. Preserving and studying such historical structures helps us understand our
+      rich heritage and pass this knowledge on to future generations.
+    </p>
+
+  </div>
+
+</div>
+
+<script>
+
+  function toggleDetails(id){
+
+    const element = document.getElementById(id);
+
+    if(element.classList.contains("hidden")){
+      element.classList.remove("hidden");
+    }
+    else{
+      element.classList.add("hidden");
+    }
+
+  }
+
+</script>
+
+</body>
+</html>
